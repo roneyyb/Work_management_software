@@ -47,7 +47,7 @@
     "uuid": "^3.4.0"
   },
   "devDependencies": {
-    "@babel/core": "7.8.7",
+    "@babel/core": "7.29.6",
     "@babel/runtime": "7.8.7",
     "@react-native-community/eslint-config": "0.0.5",
     "@typescript-eslint/eslint-plugin": "^3.3.0",
